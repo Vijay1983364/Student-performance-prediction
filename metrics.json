@@ -1,0 +1,39 @@
+{
+  "dataset_rows": 800,
+  "train_rows": 640,
+  "test_rows": 160,
+  "sklearn_version": "1.7.2",
+  "regression": {
+    "mae": 4.11355544385017,
+    "rmse": 5.420809334281229,
+    "r2": 0.6301903964307658
+  },
+  "classification": {
+    "accuracy": 0.78125,
+    "precision": 0.7241379310344828,
+    "recall": 0.6885245901639344,
+    "f1": 0.7058823529411765,
+    "roc_auc": 0.8625600264944526,
+    "confusion_matrix": [
+      [
+        83,
+        16
+      ],
+      [
+        19,
+        42
+      ]
+    ]
+  },
+  "feature_importance": {
+    "attendance": 0.12754634799457826,
+    "assignment_score": 0.130496594628775,
+    "quiz_score": 0.17739859173512534,
+    "midterm_score": 0.2849374778707797,
+    "study_hours_per_week": 0.06172780743041991,
+    "lms_logins_per_week": 0.03024367022839421,
+    "video_completion_rate": 0.06148722697100296,
+    "discussion_posts": 0.02723482630359137,
+    "previous_grade": 0.09892745683733334
+  }
+}
